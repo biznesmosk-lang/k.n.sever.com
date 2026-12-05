@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="K.n.sever — профессиональный автосервис. Диагностика, ремонт двигателя, ходовой части, тормозной системы и техническое обслуживание.">
+  <title>K.n.sever — профессиональный автосервис</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#0b0d0f;--panel:#14181b;--panel2:#1b2024;--text:#f4f5f5;--muted:#a3aaae;--accent:#d9ff43;--line:#2a3034}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Manrope,Arial,sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit}.wrap{width:min(1160px,calc(100% - 40px));margin:auto}
+    .topbar{border-bottom:1px solid var(--line);font-size:12px;color:var(--muted)}.topinner{display:flex;justify-content:space-between;gap:20px;padding:10px 0}.topinner span{display:flex;gap:8px;align-items:center}
+    header{position:sticky;top:0;z-index:20;background:#0b0d0feF;backdrop-filter:blur(16px);border-bottom:1px solid #252b2f}.nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:25px}.logo{font-size:24px;font-weight:800;letter-spacing:-1.5px}.logo b{color:var(--accent)}.navlinks{display:flex;gap:27px;font-size:13px;color:#c5cbce}.navlinks a:hover{color:var(--accent)}.navright{display:flex;align-items:center;gap:18px}.phone{font-weight:800;font-size:14px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:14px 20px;border:0;border-radius:4px;background:var(--accent);color:#101307;font-size:13px;font-weight:800;cursor:pointer;transition:.2s}.btn:hover{transform:translateY(-2px);background:#e5ff78}.btn-outline{background:transparent;color:var(--text);border:1px solid #596168}.btn-outline:hover{background:#20272b;color:var(--accent)}
+    .hero{min-height:650px;display:flex;align-items:center;position:relative;overflow:hidden;background:linear-gradient(90deg,#090b0df2 0%,#090b0dce 43%,#090b0d30 100%),url('https://images.unsplash.com/photo-1486006920555-c77dcf18193c?auto=format&fit=crop&w=2000&q=88') center/cover}.hero:after{content:"";position:absolute;inset:auto 0 0;height:130px;background:linear-gradient(transparent,var(--bg))}.hero-content{position:relative;z-index:1;max-width:680px;padding:95px 0 120px}.eyebrow{display:flex;align-items:center;gap:10px;color:var(--accent);font-size:11px;font-weight:800;letter-spacing:2px;text-transform:uppercase}.eyebrow:before{content:"";width:28px;height:2px;background:var(--accent)}h1{font-size:clamp(42px,6.2vw,76px);line-height:1.06;letter-spacing:-3.5px;margin:22px 0}.hero p{max-width:510px;color:#c4c9cc;font-size:16px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.hero-stats{display:flex;gap:42px;margin-top:55px}.stat strong{display:block;font-size:25px}.stat small{color:var(--muted);font-size:11px}
+    section{padding:92px 0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:25px;margin-bottom:35px}.section-head h2{font-size:clamp(30px,4vw,46px);line-height:1.12;letter-spacing:-1.8px;margin:12px 0 0}.section-head p{max-width:400px;color:var(--muted);font-size:13px}.services{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.service{background:var(--panel);border:1px solid var(--line);padding:27px;min-height:225px;transition:.25s}.service:hover{border-color:#718039;transform:translateY(-4px)}.service .num{color:var(--accent);font-size:12px;font-weight:800}.service h3{font-size:18px;margin:22px 0 8px}.service p{color:var(--muted);font-size:13px;margin:0}.service .more{display:inline-block;margin-top:20px;color:var(--accent);font-size:12px;font-weight:800}
+    .about{background:#111518}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:65px;align-items:center}.about-img{height:490px;position:relative;background:url('https://images.unsplash.com/photo-1625047509168-a7026f36de04?auto=format&fit=crop&w=1100&q=85') center/cover}.about-img:after{content:"";position:absolute;inset:18px -18px -18px 18px;border:1px solid #59652d;z-index:0}.about-img:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#090d0d44,transparent)}.about-copy{position:relative;z-index:1}.about-copy h2{font-size:clamp(32px,4vw,48px);line-height:1.12;letter-spacing:-2px;margin:15px 0}.about-copy>p{color:var(--muted);font-size:14px}.checks{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:30px 0}.check{font-size:13px;font-weight:700}.check:before{content:"✓";color:var(--accent);margin-right:10px}
+    .prices{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.price-card{padding:27px;background:var(--panel);border:1px solid var(--line)}.price-card.featured{border-color:var(--accent);background:#171d16}.price-card h3{font-size:17px;margin:0 0 8px}.price-card p{color:var(--muted);font-size:12px;min-height:40px}.price{font-size:28px;font-weight:800;margin:20px 0}.price small{font-size:11px;color:var(--muted);font-weight:500}.price-card ul{list-style:none;padding:0;margin:20px 0;color:#c5cbce;font-size:12px}.price-card li{padding:8px 0;border-bottom:1px solid var(--line)}.price-card li:before{content:"+";color:var(--accent);margin-right:9px}
+    .gallery{display:grid;grid-template-columns:1.25fr 1fr 1fr;grid-template-rows:220px 220px;gap:12px}.gallery img{width:100%;height:100%;object-fit:cover;filter:saturate(.75);transition:.3s}.gallery img:hover{filter:saturate(1);transform:scale(1.015)}.gallery .tall{grid-row:span 2}
+    .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}.step{border-top:1px solid #68743a;padding-top:20px}.step b{color:var(--accent);font-size:12px}.step h3{font-size:16px;margin:14px 0 7px}.step p{font-size:12px;color:var(--muted)}
+    .reviews{background:#111518}.review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.review{background:var(--panel);padding:25px;border:1px solid var(--line)}.stars{color:var(--accent);letter-spacing:3px}.review p{color:#c3c9cc;font-size:13px;min-height:90px}.review strong{font-size:13px}.review small{display:block;color:var(--muted);font-size:11px}
+    .booking{background:linear-gradient(100deg,#151b1d,#111518);border:1px solid var(--line);padding:42px;display:grid;grid-template-columns:.9fr 1.1fr;gap:45px}.booking h2{font-size:38px;line-height:1.1;letter-spacing:-1.5px;margin:12px 0}.booking-copy p{color:var(--muted);font-size:13px}.form{display:grid;grid-template-columns:1fr 1fr;gap:12px}.form input,.form select,.form textarea{width:100%;background:#0d1113;border:1px solid #333c40;color:white;padding:14px;border-radius:3px;outline:none;font-size:12px}.form input:focus,.form select:focus,.form textarea:focus{border-color:var(--accent)}.form textarea{grid-column:span 2;min-height:85px;resize:vertical}.form button{grid-column:span 2}.form-note{grid-column:span 2;color:#8e989d;font-size:10px}
+    .contacts{display:grid;grid-template-columns:.8fr 1.2fr;gap:30px}.contact-list{display:grid;gap:18px;margin-top:25px}.contact-item small{display:block;color:var(--muted);font-size:11px}.contact-item strong{font-size:15px}.map{min-height:360px;background:#1a2023;display:flex;align-items:center;justify-content:center;text-align:center;padding:25px;border:1px solid var(--line);color:var(--muted)}.map a{color:var(--accent);text-decoration:underline}
+    footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:11px}.footer-inner{display:flex;justify-content:space-between;gap:20px;align-items:center}.footer-links{display:flex;gap:20px}.float-call{display:none;position:fixed;bottom:15px;left:15px;right:15px;z-index:30}
+    @media(max-width:850px){.navlinks{display:none}.nav{height:68px}.phone{display:none}.hero{min-height:620px}.services,.prices{grid-template-columns:repeat(2,1fr)}.about-grid{gap:35px}.steps{grid-template-columns:repeat(2,1fr)}.gallery{grid-template-rows:180px 180px}.booking{grid-template-columns:1fr;gap:20px}.contacts{grid-template-columns:1fr}}
+    @media(max-width:560px){.wrap{width:min(100% - 30px,1160px)}.topinner{font-size:10px}.topinner span:last-child{display:none}.navright .btn{padding:11px 12px;font-size:11px}.hero{min-height:690px;background-position:58% center}.hero-content{padding:75px 0 110px}h1{letter-spacing:-2px}.hero p{font-size:14px}.hero-stats{gap:22px;margin-top:40px}.stat strong{font-size:21px}.stat small{font-size:9px}section{padding:65px 0}.section-head{display:block}.section-head p{margin-top:15px}.services,.prices,.review-grid{grid-template-columns:1fr}.service{min-height:190px}.about-grid{grid-template-columns:1fr}.about-img{height:320px;margin-right:12px}.checks{gap:13px}.gallery{grid-template-columns:1fr 1fr;grid-template-rows:170px 170px 170px}.gallery .tall{grid-row:span 2}.steps{grid-template-columns:1fr 1fr;gap:24px 15px}.booking{padding:25px 18px}.booking h2{font-size:32px}.form{grid-template-columns:1fr}.form textarea,.form button,.form-note{grid-column:span 1}.footer-inner{display:block}.footer-links{margin-top:14px;flex-wrap:wrap}.float-call{display:flex}.map{min-height:250px}}
+  </style>
+</head>
+<body>
+  <div class="topbar"><div class="wrap topinner"><span>⌖ Москва, ул. Автомобильная, 15</span><span>Пн–Сб: 09:00–21:00 · Вс: 10:00–18:00</span><span>Работаем без выходных по записи</span></div></div>
+  <header><div class="wrap nav">
+    <a class="logo" href="#home">K.n.sever<span style="font-size:9px;display:block;letter-spacing:3px;color:#929b9f;margin-top:-5px">SERVICE CENTER</span></a>
+    <nav class="navlinks"><a href="#services">Услуги</a><a href="#about">О нас</a><a href="#prices">Цены</a><a href="#gallery">Галерея</a><a href="#contacts">Контакты</a></nav>
+    <div class="navright"><a class="phone" href="tel:+74951234567">+7 (495) 123-45-67</a><a class="btn" href="#booking">Записаться</a></div>
+  </div></header>
+  <main>
+    <section class="hero" id="home"><div class="wrap"><div class="hero-content">
+      <div class="eyebrow">Профессиональный автосервис</div>
+      <h1>Ваш автомобиль.<br>Наша <span style="color:var(--accent)">ответственность.</span></h1>
+      <p>Точная диагностика, качественный ремонт и честный подход. Обслуживаем автомобили любых марок — от планового ТО до сложного ремонта.</p>
+      <div class="hero-actions"><a class="btn" href="#booking">Записаться на сервис ↗</a><a class="btn btn-outline" href="#services">Наши услуги</a></div>
+      <div class="hero-stats"><div class="stat"><strong>10 лет</strong><small>опыта в ремонте</small></div><div class="stat"><strong>4 500+</strong><small>довольных клиентов</small></div><div class="stat"><strong>12 мес.</strong><small>гарантия на работы</small></div></div>
+    </div></div></section>
+
+    <section id="services"><div class="wrap">
+      <div class="section-head"><div><div class="eyebrow">Что мы делаем</div><h2>Комплексный уход<br>за вашим авто</h2></div><p>Все необходимые услуги в одном месте. Перед началом работ согласуем стоимость и сроки — никаких неожиданных платежей.</p></div>
+      <div class="services">
+        <article class="service"><span class="num">01 / ДИАГНОСТИКА</span><h3>Компьютерная диагностика</h3><p>Проверка электронных систем, поиск ошибок и точное определение неисправностей.</p><a class="more" href="#booking">Узнать подробнее ↗</a></article>
+        <article class="service"><span class="num">02 / ДВИГАТЕЛЬ</span><h3>Ремонт двигателя</h3><p>Диагностика, обслуживание и ремонт двигателя с использованием проверенных деталей.</p><a class="more" href="#booking">Узнать подробнее ↗</a></article>
+        <article class="service"><span class="num">03 / ХОДОВАЯ</span><h3>Ремонт подвески</h3><p>Проверка и замена амортизаторов, рычагов, сайлентблоков и других элементов.</p><a class="more" href="#booking">Узнать подробнее ↗</a></article>
+        <article class="service"><span class="num">04 / ТОРМОЗА</span><h3>Тормозная система</h3><p>Замена колодок и дисков, обслуживание суппортов и проверка тормозной жидкости.</p><a class="more" href="#booking">Узнать подробнее ↗</a></article>
+        <article class="service"><span class="num">05 / ОБСЛУЖИВАНИЕ</span><h3>Техническое обслуживание</h3><p>Замена масла, фильтров, технических жидкостей и регламентные проверки.</p><a class="more" href="#booking">Узнать подробнее ↗</a></article>
+        <article class="service"><span class="num">06 / ЭЛЕКТРИКА</span><h3>Автоэлектрика</h3><p>Поиск неисправностей проводки, аккумулятора, генератора и электронных блоков.</p><a class="more" href="#booking">Узнать подробнее ↗</a></article>
+      </div>
+    </div></section>
+
+    <section class="about" id="about"><div class="wrap about-grid">
+      <div class="about-img" role="img" aria-label="Современная ремонтная зона автосервиса"></div>
+      <div class="about-copy"><div class="eyebrow">Почему K.n.sever</div><h2>Сервис, которому можно доверять</h2><p>Мы считаем, что хороший автосервис начинается с уважения к клиенту. Объясняем, что именно требует ремонта, показываем результаты диагностики и не выполняем дополнительные работы без согласования.</p>
+        <div class="checks"><div class="check">Опытные мастера</div><div class="check">Современное оборудование</div><div class="check">Прозрачная смета</div><div class="check">Гарантия на работы</div><div class="check">Качественные запчасти</div><div class="check">Удобная запись</div></div>
+        <a class="btn" href="#booking">Доверить нам автомобиль</a>
+      </div>
+    </div></section>
+
+    <section id="prices"><div class="wrap">
+      <div class="section-head"><div><div class="eyebrow">Стоимость обслуживания</div><h2>Понятные цены<br>без сюрпризов</h2></div><p>Ниже — ориентировочная стоимость популярных работ. Итоговая цена зависит от марки автомобиля, сложности и запчастей.</p></div>
+      <div class="prices">
+        <article class="price-card"><h3>Базовое ТО</h3><p>Плановое обслуживание автомобиля</p><div class="price">от 3 500 ₽ <small>/ работа</small></div><ul><li>Замена моторного масла</li><li>Замена масляного фильтра</li><li>Проверка основных узлов</li><li>Осмотр технических жидкостей</li></ul><a class="btn btn-outline" href="#booking">Записаться</a></article>
+        <article class="price-card featured"><div class="eyebrow">Популярная услуга</div><h3>Диагностика</h3><p>Комплексная проверка состояния авто</p><div class="price">от 1 500 ₽ <small>/ проверка</small></div><ul><li>Компьютерная диагностика</li><li>Проверка подвески</li><li>Проверка тормозной системы</li><li>Рекомендации мастера</li></ul><a class="btn" href="#booking">Записаться</a></article>
+        <article class="price-card"><h3>Тормозная система</h3><p>Обслуживание и ремонт тормозов</p><div class="price">от 2 000 ₽ <small>/ работа</small></div><ul><li>Осмотр тормозных механизмов</li><li>Замена колодок</li><li>Проверка дисков</li><li>Контроль после ремонта</li></ul><a class="btn btn-outline" href="#booking">Записаться</a></article>
+      </div>
+    </div></section>
+
+    <section id="gallery"><div class="wrap">
+      <div class="section-head"><div><div class="eyebrow">Наша мастерская</div><h2>Работаем с вниманием<br>к каждой детали</h2></div><p>Чистая рабочая зона, профессиональное оборудование и мастера, которые отвечают за результат.</p></div>
+      <div class="gallery">
+        <img class="tall" src="https://images.unsplash.com/photo-1632823471565-1ecdf5c7e9c8?auto=format&fit=crop&w=900&q=85" alt="Автомобиль в сервисной зоне">
+        <img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=700&q=85" alt="Диагностика автомобиля">
+        <img src="https://images.unsplash.com/photo-1613214150384-7f6b6f3a5f8a?auto=format&fit=crop&w=700&q=85" alt="Ремонт автомобиля">
+        <img src="https://images.unsplash.com/photo-1621905251918-48416bd8575a?auto=format&fit=crop&w=700&q=85" alt="Инструменты автомеханика">
+        <img src="https://images.unsplash.com/photo-1599256872237-5dcc0fbe9668?auto=format&fit=crop&w=700&q=85" alt="Автомобиль в мастерской">
+      </div>
+    </div></section>
+
+    <section><div class="wrap">
+      <div class="section-head"><div><div class="eyebrow">Просто и прозрачно</div><h2>Как проходит ремонт</h2></div><p>Вы всегда знаете, на каком этапе находится ваш автомобиль и за что вы платите.</p></div>
+      <div class="steps">
+        <div class="step"><b>ШАГ 01</b><h3>Заявка и запись</h3><p>Оставляете заявку на сайте или звоните нам. Подбираем удобное время.</p></div>
+        <div class="step"><b>ШАГ 02</b><h3>Осмотр и диагностика</h3><p>Мастер проверяет автомобиль и определяет причину неисправности.</p></div>
+        <div class="step"><b>ШАГ 03</b><h3>Согласование</h3><p>Сообщаем стоимость и сроки. Начинаем ремонт только после вашего согласия.</p></div>
+        <div class="step"><b>ШАГ 04</b><h3>Готовый автомобиль</h3><p>Проверяем результат, выдаём автомобиль и рекомендации по обслуживанию.</p></div>
+      </div>
+    </div></section>
+
+    <section class="reviews"><div class="wrap">
+      <div class="section-head"><div><div class="eyebrow">Мнение клиентов</div><h2>Нам доверяют<br>свои автомобили</h2></div><p>Примеры оформления отзывов. Перед публикацией замените их на реальные отзывы клиентов.</p></div>
+      <div class="review-grid">
+        <article class="review"><div class="stars">★★★★★</div><p>«Быстро нашли причину стука в подвеске, подробно объяснили, что нужно заменить. Стоимость согласовали заранее. Спасибо!»</p><strong>Александр К.</strong><small>Обслуживание подвески</small></article>
+        <article class="review"><div class="stars">★★★★★</div><p>«Записался на ТО, приняли вовремя. Работу сделали аккуратно, после обслуживания дали рекомендации. Хорошее отношение к клиенту».</p><strong>Дмитрий С.</strong><small>Техническое обслуживание</small></article>
+        <article class="review"><div class="stars">★★★★★</div><p>«Понравилось, что ничего лишнего не навязывают. Сначала диагностика, потом понятная смета. Буду обращаться ещё».</p><strong>Ирина М.</strong><small>Компьютерная диагностика</small></article>
+      </div>
+    </div></section>
+
+    <section id="booking"><div class="wrap booking">
+      <div class="booking-copy"><div class="eyebrow">Запись на обслуживание</div><h2>Ваш автомобиль<br>заслуживает лучшего.</h2><p>Оставьте заявку — администратор свяжется с вами, уточнит детали и подтвердит удобное время.</p><p style="color:var(--accent);font-weight:800">☎ +7 (495) 123-45-67</p></div>
+      <form class="form" id="bookingForm">
+        <input name="name" placeholder="Ваше имя" required>
+        <input name="phone" type="tel" placeholder="Номер телефона" required>
+        <input name="car" placeholder="Марка и модель автомобиля">
+        <select name="service"><option value="">Выберите услугу</option><option>Диагностика</option><option>Ремонт двигателя</option><option>Ремонт подвески</option><option>Тормозная система</option><option>Техническое обслуживание</option><option>Автоэлектрика</option><option>Другое</option></select>
+        <textarea name="comment" placeholder="Опишите проблему или удобное время (необязательно)"></textarea>
+        <button class="btn" type="submit">Отправить заявку ↗</button>
+        <div class="form-note">Нажимая кнопку, вы соглашаетесь на обработку персональных данных. Демоверсия: подключите форму к CRM, почте или мессенджеру перед запуском.</div>
+      </form>
+    </div></section>
+
+    <section id="contacts"><div class="wrap contacts">
+      <div><div class="eyebrow">Мы на связи</div><h2 style="font-size:40px;line-height:1.1;letter-spacing:-1.5px">Приезжайте<br>в K.n.sever</h2>
+        <div class="contact-list">
+          <div class="contact-item"><small>АДРЕС</small><strong>Москва, ул. Автомобильная, 15</strong></div>
+          <div class="contact-item"><small>ТЕЛЕФОН</small><strong><a href="tel:+74951234567">+7 (495) 123-45-67</a></strong></div>
+          <div class="contact-item"><small>ЭЛЕКТРОННАЯ ПОЧТА</small><strong><a href="mailto:info@autopro-demo.ru">info@autopro-demo.ru</a></strong></div>
+          <div class="contact-item"><small>РЕЖИМ РАБОТЫ</small><strong>Пн–Сб: 09:00–21:00<br>Вс: 10:00–18:00</strong></div>
+        </div>
+      </div>
+      <div class="map"><div><div style="font-size:35px">⌖</div><strong style="color:white">Здесь будет карта автосервиса</strong><p>Замените этот блок на карту с реальным адресом.</p><a href="https://yandex.ru/maps/" target="_blank" rel="noopener">Открыть Яндекс Карты ↗</a></div></div>
+    </div></section>
+  </main>
+  <footer><div class="wrap footer-inner"><div><a class="logo" href="#home">K.n.sever</a><div>© 2026 K.n.sever. Все права защищены.</div></div><div class="footer-links"><a href="#services">Услуги</a><a href="#prices">Цены</a><a href="#contacts">Контакты</a><a href="#booking">Запись</a></div><div>Сайт-концепт · Демонстрационные данные</div></div></footer>
+  <a class="btn float-call" href="tel:+74951234567">☎ Позвонить в автосервис</a>
+  <script>
+    document.getElementById('bookingForm').addEventListener('submit', function(e){
+      e.preventDefault();
+      const data = new FormData(this);
+      const name = data.get('name'), phone = data.get('phone');
+      alert('Спасибо, ' + name + '! Заявка в демоверсии заполнена. Для реального приёма заявок подключите форму к CRM, почте или WhatsApp. Телефон: ' + phone);
+      this.reset();
+    });
+  </script>
+</body>
+</html>
